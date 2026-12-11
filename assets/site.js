@@ -11,26 +11,12 @@
       : { embed: `https://view.officeapps.live.com/op/embed.aspx?src=${src}`, full: `https://view.officeapps.live.com/op/view.aspx?src=${src}` };
   }
 
-  /* coverage table */
-  const body = document.getElementById("coverage");
-  S.coverage.forEach((c) => {
-    const tr = document.createElement("tr");
-    tr.innerHTML = `
-      <td class="tkr">${c.ticker}</td>
-      <td>${c.company}</td>
-      <td class="call call-${c.call}">${c.call[0].toUpperCase() + c.call.slice(1)}</td>
-      <td class="work"></td>`;
-    const work = tr.querySelector(".work");
-    [["model", c.model], ["deck", c.deck]].forEach(([label, f], i) => {
-      if (!f) return;
-      if (work.childNodes.length) work.append(" · ");
-      const a = document.createElement("a");
-      a.href = `#${c.ticker}-${label}`;
-      a.textContent = label[0].toUpperCase() + label.slice(1);
-      a.addEventListener("click", (e) => { e.preventDefault(); open(c, label, f); });
-      work.append(a);
-    });
-    body.appendChild(tr);
+  /* inline links: <a data-open="VZ:model"> */
+  document.querySelectorAll("[data-open]").forEach((a) => {
+    const [tkr, label] = a.dataset.open.split(":");
+    const c = S.coverage.find((x) => x.ticker === tkr);
+    if (!c || !c[label]) return;
+    a.addEventListener("click", (e) => { e.preventDefault(); open(c, label, c[label]); });
   });
 
   /* viewer */
