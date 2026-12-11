@@ -1,75 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Soham A. Bhatia - Finance & Statistics student at Kelley School of Business, IUB. Financial models and investment pitch decks." />
-  <meta name="theme-color" content="#000000" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Soham A. Bhatia</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-
-  <style>
-    /* PAGE-SPECIFIC STYLES - index.html */
-
-    /* Homepage title override */
-    h1 {
-      font-size: 2rem;
-      font-weight: 700;
-      margin: 0 0 1.5rem 0;
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .contact-lines {
-      margin-bottom: 2.5rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .contact-lines a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    .contact-lines a:hover { text-decoration: underline; }
-
-    p {
-      color: var(--muted);
-      font-size: 1rem;
-      max-width: 680px;
-      text-align: justify;
-      text-justify: inter-word;
-      hyphens: auto;
-    }
-  </style>
+  <meta name="description" content="Soham A. Bhatia: Finance & Statistics student at the Kelley School of Business, Indiana University. Financial models and investment pitches.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
 </head>
-
 <body>
-  <nav>
-    <div class="nav-links">
-      <a href="index.html" class="active">home</a>
-      <a href="models.html">models</a>
-      <a href="pitches.html">pitches</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Soham A. Bhatia</a>
+      <nav class="site-nav">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="models.html">Models</a>
+        <a href="pitches.html">Pitches</a>
+      </nav>
     </div>
-
-    <div class="nav-links">
-      <a href="https://www.linkedin.com/in/sohambhatia06" target="_blank">linkedin</a>
-      <a href="https://github.com/SohamBhatia2006" target="_blank">github</a>
-      <a href="https://x.com/SohamBhatia2" target="_blank">twitter</a>
-    </div>
-  </nav>
+  </header>
 
   <main>
-    <h1>Soham A. Bhatia</h1>
+    <div class="wrap">
+      <section class="hero">
+        <h1>Soham A. Bhatia</h1>
+        <p class="sub">Finance &amp; Statistics · Kelley School of Business, Indiana University</p>
+        <p class="bio">
+          I enjoy everything about public equities and investment management. My models and
+          investment pitches are below; I'd love any feedback or resources that make my analysis
+          and process sharper. I'm currently looking for an ER/HF seat to gain further experience.
+        </p>
+        <div class="links">
+          <a href="mailto:sobhatia@iu.edu">sobhatia@iu.edu</a>
+          <a href="mailto:bhatiasoham14@gmail.com">bhatiasoham14@gmail.com</a>
+          <a href="https://www.linkedin.com/in/sohambhatia06" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/SohamBhatia2006" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://x.com/SohamBhatia2" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </section>
 
-    <div class="contact-lines">
-      <div><a href="mailto:sobhatia@iu.edu">sobhatia@iu.edu</a></div>
-      <div><a href="mailto:bhatiasoham14@gmail.com">bhatiasoham14@gmail.com</a></div>
+      <section>
+        <div class="section-head"><h2>Models</h2><a href="models.html">All models →</a></div>
+        <div class="list" data-list="models"></div>
+      </section>
+
+      <section>
+        <div class="section-head"><h2>Pitches</h2><a href="pitches.html">All pitches →</a></div>
+        <div class="list" data-list="pitches"></div>
+      </section>
     </div>
+  </main>
 
-    <p>
-      Hi, I'm a student at the Kelley School of Business, IUB. Studying finance and statistics, I enjoy everything about public equities and the investment management space. I have my models and investment pitches here, I'd love any feedback or resources to make me better at investment analysis and refine my process. I'm currently looking for a ER/HF seat to gain further experience.
+  <footer>
+    <div class="wrap">© <span id="yr"></span> Soham A. Bhatia</div>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/site.js"></script>
+  <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+</body>
+</html>
