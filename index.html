@@ -3,62 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Soham A. Bhatia</title>
-  <meta name="description" content="Soham A. Bhatia: Finance & Statistics student at the Kelley School of Business, Indiana University. Financial models and investment pitches.">
+  <title>Soham Bhatia</title>
+  <meta name="description" content="Soham Bhatia: equity research, financial models and stock pitches. Finance & Statistics at the Kelley School of Business, Indiana University.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="index.html">Soham A. Bhatia</a>
-      <nav class="site-nav">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="models.html">Models</a>
-        <a href="pitches.html">Pitches</a>
-      </nav>
-    </div>
-  </header>
-
   <main>
-    <div class="wrap">
-      <section class="hero">
-        <h1>Soham A. Bhatia</h1>
-        <p class="sub">Finance &amp; Statistics · Kelley School of Business, Indiana University</p>
-        <p class="bio">
-          I enjoy everything about public equities and investment management. My models and
-          investment pitches are below; I'd love any feedback or resources that make my analysis
-          and process sharper. I'm currently looking for an ER/HF seat to gain further experience.
-        </p>
-        <div class="links">
-          <a href="mailto:sobhatia@iu.edu">sobhatia@iu.edu</a>
-          <a href="mailto:bhatiasoham14@gmail.com">bhatiasoham14@gmail.com</a>
-          <a href="https://www.linkedin.com/in/sohambhatia06" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="https://github.com/SohamBhatia2006" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="https://x.com/SohamBhatia2" target="_blank" rel="noopener">X ↗</a>
-        </div>
-      </section>
+    <h1>soham bhatia</h1>
+    <p class="sub">public equities · finance &amp; statistics at kelley, indiana university</p>
 
-      <section>
-        <div class="section-head"><h2>Models</h2><a href="models.html">All models →</a></div>
-        <div class="list" data-list="models"></div>
-      </section>
+    <blockquote class="epigraph">
+      Price is what you pay. Value is what you get.
+      <cite>— Warren Buffett</cite>
+    </blockquote>
 
-      <section>
-        <div class="section-head"><h2>Pitches</h2><a href="pitches.html">All pitches →</a></div>
-        <div class="list" data-list="pitches"></div>
-      </section>
+    <p>
+      I spend most of my time on public equities: reading filings, building models, and writing up
+      the ones I'd actually put money behind. Everything I've done is below, models open right in
+      the page. I'd love feedback or resources that sharpen my process.
+    </p>
+    <p>Currently looking for an equity research or hedge fund seat.</p>
+
+    <h2>coverage</h2>
+    <table>
+      <thead><tr><th>ticker</th><th>company</th><th>call</th><th>work</th></tr></thead>
+      <tbody id="coverage"></tbody>
+    </table>
+
+    <div class="links">
+      <a href="mailto:sobhatia@iu.edu">email</a>
+      <a href="https://www.linkedin.com/in/sohambhatia06" target="_blank" rel="noopener">linkedin</a>
+      <a href="https://x.com/SohamBhatia2" target="_blank" rel="noopener">twitter</a>
+      <a href="https://github.com/SohamBhatia2006" target="_blank" rel="noopener">github</a>
     </div>
   </main>
 
-  <footer>
-    <div class="wrap">© <span id="yr"></span> Soham A. Bhatia</div>
-  </footer>
-
   <script src="assets/data.js"></script>
   <script src="assets/site.js"></script>
-  <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
 </body>
 </html>
