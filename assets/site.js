@@ -18,7 +18,7 @@
     tr.innerHTML = `
       <td class="tkr">${c.ticker}</td>
       <td>${c.company}</td>
-      <td class="call call-${c.call}">${c.call}</td>
+      <td class="call call-${c.call}">${c.call[0].toUpperCase() + c.call.slice(1)}</td>
       <td class="work"></td>`;
     const work = tr.querySelector(".work");
     [["model", c.model], ["deck", c.deck]].forEach(([label, f], i) => {
@@ -26,7 +26,7 @@
       if (work.childNodes.length) work.append(" · ");
       const a = document.createElement("a");
       a.href = `#${c.ticker}-${label}`;
-      a.textContent = label;
+      a.textContent = label[0].toUpperCase() + label.slice(1);
       a.addEventListener("click", (e) => { e.preventDefault(); open(c, label, f); });
       work.append(a);
     });
@@ -53,7 +53,7 @@
 
   function open(c, label, f) {
     const u = urls(f);
-    dlg.querySelector(".title").textContent = `${c.ticker} — ${label}`;
+    dlg.querySelector(".title").textContent = `${c.ticker} · ${c.company} · ${label === "model" ? "Model" : "Deck"}`;
     dlg.querySelector("[data-full]").href = u.full;
     dlg.querySelector("[data-dl]").href = dl(f);
     loading.hidden = false;
